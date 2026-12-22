@@ -17,7 +17,10 @@ def d(bl,cam):
             st=e[0]>>4
             if not st: continue
             c+=1; nome=cam+'/'+e[1:1+(e[0]&15)].decode('latin1'); k=e[17]|e[18]<<8; eof=e[21]|e[22]<<8|e[23]<<16; nb=e[19]|e[20]<<8; a=len(uso)
-            if st==13: print('%-40s DIR %3d blocos'%(nome,nb)); d(k,nome); continue
+            if st==13:
+                h=B(k); pai=(h[0x27]|h[0x28]<<8,h[0x29])
+                if pai!=(n,i+1): prob.append('%s: aponta para %s, esta em %s'%(nome,pai,(n,i+1)))
+                print('%-40s DIR %3d blocos'%(nome,nb)); d(k,nome); continue
             usa(k,nome); L=[k]
             if st==2: x2=B(k); L=[x2[j]|x2[j+256]<<8 for j in range(256)]; [usa(b,nome) for b in L if b]
             if st==3:

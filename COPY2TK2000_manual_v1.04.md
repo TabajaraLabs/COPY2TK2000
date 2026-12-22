@@ -1,12 +1,12 @@
-# COPY2TK2000 – manual (v1.03, 22/12/2026)
+# COPY2TK2000 – manual (v1.04, 22/12/2026)
 
-Gerenciador de arquivos do TK2000 para o TKProDOS, feito pela Tabajara Labs. As funções seguem as do Copy II Plus, mas o programa é **código próprio**, escrito para o TK2000 e todo em português. Ocupa 22 KB (o original tem 28 KB).
+Gerenciador de arquivos do TK2000 para o TKProDOS, feito pela Tabajara Labs. As funções seguem as do Copy II Plus, mas o programa é **código próprio**, escrito para o TK2000 e todo em português. Ocupa 27 KB, num arquivo só (o original tem 28 KB).
 
-**Situação:** arquivos, editor hexadecimal e impressão prontos e testados no TK2000 **simulado**, com os discos conferidos byte a byte. Falta o teste no TK2000 real, e a impressão ainda não foi testada com uma impressora de verdade.
+**Situação:** arquivos, editor hexadecimal, impressão e funções de disco prontos e testados no TK2000 **simulado**, com os discos conferidos byte a byte. Falta o teste no TK2000 real, e a impressão ainda não foi testada com uma impressora de verdade, nem a formatação com uma unidade de disquete de verdade.
 
 ## Como abrir
 
-O disco `COPY2TK2000_v1.03` (.po e .dsk) dá boot e cai no Bitsy Bye, com o COPY2TK2000 já selecionado: aperte RETURN. Do BASIC: `-COPY2TK2000`.
+O disco `COPY2TK2000_v1.04` (.po e .dsk) dá boot e cai no Bitsy Bye, com o COPY2TK2000 já selecionado: aperte RETURN. Do BASIC: `-COPY2TK2000`.
 
 ![Menu principal](telas/1_menu.png)
 
@@ -71,7 +71,7 @@ Para chegar em `>> OPCOES`, suba até passar da primeira linha da primeira tela 
 
 **Atenção ao editar blocos:** um byte errado no diretório ou no mapa pode estragar o disco inteiro. Treine numa cópia. No arquivo travado o editor só mostra (`SO LEITURA`), mas a edição de blocos não respeita a trava, porque trabalha abaixo dos arquivos. O editor não aumenta nem diminui o arquivo.
 
-## Imprimir (novo na v1.03)
+## Imprimir
 
 ![Menu de impressão](telas/4_imprimir.png)
 
@@ -93,6 +93,18 @@ Usa a **porta paralela do próprio TK2000**. A ROM do TK2000 não tem rotina de 
 - **Impressora desligada:** depois de uns 15 segundos o programa avisa e volta. O aviso LIGADA/DESLIGADA vem do sinal "ocupada" da porta; sem cabo, a indicação pode não ser confiável.
 - No editor hexadecimal, `>> OPCOES` também imprime o bloco ou a tela.
 
+## Disco e diretório (novo na v1.04)
+
+![Menu de disco](telas/5_disco.png)
+
+- **Ordenar o diretório.** Por nome, tipo, data (mais novo primeiro) ou tamanho (maior primeiro). A ordem fica gravada no disco. Na pasta principal, o programa de boot continua em primeiro.
+- **Escolher o programa de boot.** O ProDOS executa o primeiro arquivo `.SYSTEM` da pasta principal. Aqui você escolhe qual será; o primeiro da lista é o atual.
+- **Recuperar arquivo apagado.** Escolha a pasta e o arquivo. O ProDOS não guarda o tamanho do nome apagado, então podem sobrar letras no fim (`COPYIIPLUS.8.44`): apague com a seta para a esquerda e aperte RETURN. O programa confere **todos** os blocos antes de gravar; se algum já foi usado por outro arquivo, ele recusa. Quanto antes recuperar, melhor.
+- **Verificar o disco.** Lê todos os blocos e lista os que têm defeito. Não grava nada.
+- **Formatar.** Disquete no drive: grava as 35 trilhas, cria o disco ProDOS e verifica. Volume da placa (slot 7): só recria o diretório e o mapa, e precisa já ser um disco ProDOS. O disco novo recebe o carregador de boot; para dar boot, copie `PRODOS` e um programa `.SYSTEM` para ele.
+
+**Não desligue o TK2000 enquanto ele ordena, recupera ou formata.**
+
 ## Cuidados que o programa toma
 
 - Confere se cabe **antes** de apagar o arquivo antigo do destino.
@@ -103,24 +115,20 @@ Usa a **porta paralela do próprio TK2000**. A ROM do TK2000 não tem rotina de 
 ## Limites
 
 - Dois discos ligados com o mesmo nome: o ProDOS só enxerga um. Mude o nome de um deles.
+- Ordenar: pastas de até 168 lugares (13 blocos).
 - Até 200 itens mostrados por pasta. Copiar ou apagar a pasta inteira não tem esse limite.
 - A cópia precisa dos dois discos ligados ao mesmo tempo. Trocar disquete num drive só ainda não.
 - Nomes de arquivo: até 15 caracteres, só letras, números e ponto, começando por letra. Caminho completo: até 64.
 
 ## Próximas etapas
 
-O programa principal está cheio. As funções de disco vão para um segundo programa, aberto pelo menu.
-
 | Função (como no Copy II Plus) | Situação |
 |---|---|
 | Catálogo, copiar, apagar, renomear, travar, criar pasta | Pronto |
 | Ver e editar arquivos e blocos em hexadecimal | Pronto |
 | Imprimir | Pronto |
-| Ordenar o diretório | Próxima versão |
-| Escolher o programa de boot | Próxima versão |
-| Recuperar arquivo apagado | Próxima versão |
-| Formatar disquete e volume | Próxima versão |
-| Copiar disco inteiro, verificar, comparar, mapa | Planejado |
+| Ordenar, programa de boot, recuperar, verificar, formatar | Pronto |
+| Copiar disco inteiro, comparar, mapa do disco | Planejado |
 | TKDOS 3.3: catálogo e cópia de arquivos de e para ProDOS | Planejado |
 | Medir a velocidade do drive | Planejado |
 | Editor de texto | Planejado |
