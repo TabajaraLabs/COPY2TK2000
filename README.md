@@ -3,7 +3,7 @@
 Programa para o **Microdigital TK2000 de 64 KB** com o [TKProdos](https://github.com/TabajaraLabs/TKPRODOS) (o ProDOS 8 portado para o TK2000). As funções seguem as do Copy II Plus, mas o **código é próprio**, escrito para o TK2000 e todo em português.
 
 > ## ⚠️ EXPERIMENTAL
-> A v1.04 foi testada **somente em simulador** (ROM real do TK2000 e núcleo da placa MasterEMU). Falta o teste no TK2000 real, e a impressão ainda não foi testada com impressora de verdade, nem a formatação com unidade de disquete de verdade. Use cópias dos seus discos.
+> A v1.04 foi testada **somente em simulador** (com a ROM real do TK2000). Falta o teste no TK2000 real, e a impressão ainda não foi testada com impressora de verdade, nem a formatação com unidade de disquete de verdade. Use cópias dos seus discos.
 
 ![Menu principal](telas/1_menu.png)
 

@@ -10,7 +10,7 @@ O disco `COPY2TK2000_v1.04` (.po e .dsk) dá boot e cai no Bitsy Bye, com o COPY
 
 ![Menu principal](telas/1_menu.png)
 
-O menu mostra também a data e a hora do ProDOS (precisa de relógio, como o da placa MasterEMU), a memória (`RAM 64K` ou `RAM 64K+EXPANSAO`) e se a impressora está ligada. Esses dados são lidos de novo cada vez que o menu aparece.
+O menu mostra também a data e a hora do ProDOS (precisa de um relógio), a memória (`RAM 64K` ou `RAM 64K+EXPANSAO`) e se a impressora está ligada. Esses dados são lidos de novo cada vez que o menu aparece.
 
 ## Teclas
 
@@ -101,7 +101,7 @@ Usa a **porta paralela do próprio TK2000**. A ROM do TK2000 não tem rotina de 
 - **Escolher o programa de boot.** O ProDOS executa o primeiro arquivo `.SYSTEM` da pasta principal. Aqui você escolhe qual será; o primeiro da lista é o atual.
 - **Recuperar arquivo apagado.** Escolha a pasta e o arquivo. O ProDOS não guarda o tamanho do nome apagado, então podem sobrar letras no fim (`COPYIIPLUS.8.44`): apague com a seta para a esquerda e aperte RETURN. O programa confere **todos** os blocos antes de gravar; se algum já foi usado por outro arquivo, ele recusa. Quanto antes recuperar, melhor.
 - **Verificar o disco.** Lê todos os blocos e lista os que têm defeito. Não grava nada.
-- **Formatar.** Disquete no drive: grava as 35 trilhas, cria o disco ProDOS e verifica. Volume da placa (slot 7): só recria o diretório e o mapa, e precisa já ser um disco ProDOS. O disco novo recebe o carregador de boot; para dar boot, copie `PRODOS` e um programa `.SYSTEM` para ele.
+- **Formatar.** Disquete no drive: grava as 35 trilhas, cria o disco ProDOS e verifica. Disco rígido (slot 7): só recria o diretório e o mapa, e precisa já ser um disco ProDOS. O disco novo recebe o carregador de boot; para dar boot, copie `PRODOS` e um programa `.SYSTEM` para ele.
 
 **Não desligue o TK2000 enquanto ele ordena, recupera ou formata.**
 
