@@ -1,5 +1,7 @@
 # COPY2TK2000 – manual (v1.04, 22/12/2026)
 
+*[English](COPY2TK2000_manual_v1.04_en.md)*
+
 Gerenciador de arquivos do TK2000 para o TKProDOS, feito pela Tabajara Labs. As funções seguem as do Copy II Plus, mas o programa é **código próprio**, escrito para o TK2000 e todo em português. Ocupa 27 KB, num arquivo só (o original tem 28 KB).
 
 **Situação:** arquivos, editor hexadecimal, impressão e funções de disco prontos e testados no TK2000 **simulado**, com os discos conferidos byte a byte. Falta o teste no TK2000 real, e a impressão ainda não foi testada com uma impressora de verdade, nem a formatação com uma unidade de disquete de verdade.

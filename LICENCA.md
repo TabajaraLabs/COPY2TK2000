@@ -1,5 +1,7 @@
 # Licença
 
+*[English](LICENCA_en.md)*
+
 Copyright (c) 2026 Tabajara Labs.
 
 **Todo o conteúdo original deste repositório** (documentos, esquemas, placas, firmware, software e demais arquivos de autoria de Tabajara Labs) está licenciado sob a **Creative Commons Atribuição‑NãoComercial 4.0 Internacional (CC BY‑NC 4.0)**: <https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br>. O texto legal completo está no arquivo `LICENSE`.

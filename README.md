@@ -1,6 +1,8 @@
 # COPY2TK2000 — gerenciador de arquivos e discos do TK2000
 
-Programa para o **Microdigital TK2000 de 64 KB** com o [TKProdos](https://github.com/TabajaraLabs/TKPRODOS) (o ProDOS 8 portado para o TK2000). As funções seguem as do Copy II Plus, mas o **código é próprio**, escrito para o TK2000 e todo em português.
+*[English](README_en.md)*
+
+Programa para o **Microdigital TK2000 de 64 KB** com o [TKProdos](https://github.com/TabajaraLabs/TKPRODOS) (o ProDOS 8 portado para o TK2000). As funções seguem as do Copy II Plus, mas o **código é próprio**, escrito para o TK2000 e todo em português. Há também uma versão em inglês: os arquivos com `_en` no nome.
 
 > ## ⚠️ EXPERIMENTAL
 > A v1.04 foi testada **somente em simulador** (com a ROM real do TK2000). Falta o teste no TK2000 real, e a impressão ainda não foi testada com impressora de verdade, nem a formatação com unidade de disquete de verdade. Use cópias dos seus discos.
@@ -42,6 +44,7 @@ python3 testes/confere_po.py NOVO.po                                            
 | `fontes/c2.c` | O programa (C, cc65) |
 | `fontes/tk.s` | Partida, tela, teclado, impressora e chamadas ao ProDOS (6502) |
 | `fontes/c2.cfg` | Mapa de memória |
+| `fontes/compila_en.sh`, `c2_textos_en.txt`, `traduz_v1.01.py`, `abertura_en_v1.01.py`, `READ.ME_en.txt` | Versão em inglês: trocam os textos numa cópia temporária do fonte e compilam |
 | `fontes/comprime_v1.01.py` | Comprime os textos na compilação (o programa os abre ao mostrar) |
 
 ## Próximas funções
