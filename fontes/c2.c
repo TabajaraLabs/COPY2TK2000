@@ -1,7 +1,7 @@
 /* COPY2TK2000 - gerenciador de arquivos e discos do TK2000 (TKProDOS). Tabajara Labs, dez/2026.
    Codigo proprio; as funcoes seguem as do Copy II Plus. Tudo por setas, RETURN e "esquerda = voltar". */
 #include <string.h>
-#define VERSAO "V1.04"
+#define VERSAO "V1.05"
 typedef unsigned char u8;
 typedef unsigned int  u16;
 typedef unsigned long u32;
@@ -724,7 +724,7 @@ static u8 editor(void) {                             /* devolve a tecla que saiu
         }
         else if (k == ('G' | 0x80)) { ed_grava(); ed_tela(0); continue; }
         else if ((k == K_RET || digito(k) < 16) && ed_len) {
-            if (ed_ro) { bipe(); continue; }
+            if (ed_ro || ed_ver) { bipe(); continue; }   /* ver e so ver (v1.05) */
             v = digito(k) < 16 ? digito(k) << 4 | (BUF[ed_c] & 15) : BUF[ed_c];
             rodape("CIMA/BAIXO: MUDA O DIGITO  < >: ANDA", "RETURN: ACEITA  < NO INICIO: DESISTE");
             ed_cel(ed_c, 0);

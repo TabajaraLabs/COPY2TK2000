@@ -1,5 +1,5 @@
 # COPY2TK2000: textos em ingles (portugues<TAB>ingles). Limites: titulo 24, linha de executar 25, opcao 30, linhas de baixo 38.
-V1.04
+V1.05
 COPY2TK 
 ERRO DE LEITURA OU GRAVACAO	READ OR WRITE ERROR
 NAO HA DRIVE	NO DRIVE

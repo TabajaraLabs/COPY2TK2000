@@ -4,7 +4,7 @@
 
 A program for the **64 KB Microdigital TK2000** running [TKProdos](https://github.com/TabajaraLabs/TKPRODOS) (ProDOS 8 ported to the TK2000). Its functions follow those of Copy II Plus, but the **code is our own**, written for the TK2000.
 
-**The program comes in two languages.** Files ending in `_en` are in English; the others are in Portuguese. The code is the same.
+**The program comes in two languages.** Files ending in `_en` are in English; the others are in Portuguese. The English files stay at **v1.04**; the Portuguese version is at v1.05, which fixes one thing: in v1.04, RETURN lets you change a byte while *viewing* a file in hexadecimal, and G saves it after you confirm. When viewing, just do not press those keys. The source here already has the fix.
 
 > ## ⚠️ EXPERIMENTAL
 > v1.04 has been tested **only in a simulator** (with the real TK2000 ROM). It still has to be tested on a real TK2000; printing has not been tested with a real printer, nor formatting with a real floppy drive. Use copies of your disks.
@@ -35,7 +35,7 @@ python3 fontes/poe_arquivo_v1.01.py COPY2TK2000_v1.04_en.SYS MYDISK.po COPY2TK20
 You need [cc65](https://cc65.github.io) and Python 3.
 
 ```bash
-bash fontes/compila_en.sh COPY2TK2000_en.SYS COPY2TK2000_v1.04.po NEW_en.po   # program, source disk, new disk (.po and .dsk)
+bash fontes/compila_en.sh COPY2TK2000_en.SYS COPY2TK2000_v1.05.po NEW_en.po   # program, source disk, new disk (.po and .dsk)
 python3 testes/confere_po.py NEW_en.po                                        # checks the disk's tree and block map
 ```
 

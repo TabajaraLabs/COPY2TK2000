@@ -1,6 +1,6 @@
-# COPY2TK2000 – manual (v1.04, 22/12/2026)
+# COPY2TK2000 – manual (v1.05, 23/12/2026)
 
-*[English](COPY2TK2000_manual_v1.04_en.md)*
+*[English (v1.04)](COPY2TK2000_manual_v1.04_en.md)*
 
 Gerenciador de arquivos do TK2000 para o TKProDOS, feito pela Tabajara Labs. As funções seguem as do Copy II Plus, mas o programa é **código próprio**, escrito para o TK2000 e todo em português. Ocupa 27 KB, num arquivo só (o original tem 28 KB).
 
@@ -8,7 +8,7 @@ Gerenciador de arquivos do TK2000 para o TKProDOS, feito pela Tabajara Labs. As 
 
 ## Como abrir
 
-O disco `COPY2TK2000_v1.04` (.po e .dsk) dá boot e cai no Bitsy Bye, com o COPY2TK2000 já selecionado: aperte RETURN. Do BASIC: `-COPY2TK2000`.
+O disco `COPY2TK2000_v1.05` (.po e .dsk) dá boot e cai no Bitsy Bye, com o COPY2TK2000 já selecionado: aperte RETURN. Do BASIC: `-COPY2TK2000`.
 
 ![Menu principal](telas/1_menu.png)
 
@@ -35,7 +35,7 @@ Lista de marcar, com a linha de executar no alto:
 
 ## O que cada função faz
 
-- **Catálogo e ver arquivos.** Nome, tipo, blocos e data. `*` antes do nome quer dizer travado. RETURN num arquivo mostra o conteúdo: texto para TXT, hexadecimal para os outros. A seta para a direita troca entre os dois.
+- **Catálogo e ver arquivos.** Nome, tipo, blocos e data. `*` antes do nome quer dizer travado. RETURN num arquivo mostra o conteúdo: texto para TXT, hexadecimal para os outros. A seta para a direita troca entre os dois. Ver é só ver: não muda nada no disco.
 - **Copiar arquivos e pastas.** Marque os itens, execute, e escolha o disco e a pasta de destino. Pastas vão com tudo que têm dentro. Tipo, endereço, datas e trava são preservados. Se já existe um arquivo com o nome, você escolhe: substituir, substituir sempre, pular, dar outro nome ou parar.
 - **Apagar.** Pede confirmação, com "NÃO" já selecionado. Pastas vão com tudo que têm dentro. Arquivo travado não é apagado.
 - **Renomear arquivo ou disco.** Na lista de discos, RETURN renomeia o disco e a seta para a direita entra nele.
@@ -134,3 +134,8 @@ Usa a **porta paralela do próprio TK2000**. A ROM do TK2000 não tem rotina de 
 | TKDOS 3.3: catálogo e cópia de arquivos de e para ProDOS | Planejado |
 | Medir a velocidade do drive | Planejado |
 | Editor de texto | Planejado |
+
+## Histórico
+
+- **v1.05 (23/12/2026):** ao ver um arquivo em hexadecimal, RETURN e as teclas 0 a F não mudam mais o byte. Na v1.04 dava para alterar e até gravar por ali, com confirmação. Para alterar, use *Editar arquivo (hexa)*.
+- **v1.04 (22/12/2026):** ordenar, programa de boot, recuperar, verificar e formatar.
